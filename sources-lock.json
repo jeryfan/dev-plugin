@@ -16,7 +16,19 @@
       "repo": "https://github.com/citrolabs/ego-lite.git",
       "commit": "56589ea"
     },
+    "docx": {
+      "repo": "https://github.com/anthropics/skills.git",
+      "commit": "e4bb5d9"
+    },
     "mcp-builder": {
+      "repo": "https://github.com/anthropics/skills.git",
+      "commit": "e4bb5d9"
+    },
+    "pdf": {
+      "repo": "https://github.com/anthropics/skills.git",
+      "commit": "e4bb5d9"
+    },
+    "pptx": {
       "repo": "https://github.com/anthropics/skills.git",
       "commit": "e4bb5d9"
     },
@@ -25,6 +37,10 @@
       "commit": "e4bb5d9"
     },
     "webapp-testing": {
+      "repo": "https://github.com/anthropics/skills.git",
+      "commit": "e4bb5d9"
+    },
+    "xlsx": {
       "repo": "https://github.com/anthropics/skills.git",
       "commit": "e4bb5d9"
     },

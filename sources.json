@@ -20,7 +20,15 @@
     {
       "repo": "https://github.com/anthropics/skills.git",
       "path": "skills",
-      "include": ["skill-creator", "mcp-builder", "webapp-testing"]
+      "include": [
+        "skill-creator",
+        "mcp-builder",
+        "webapp-testing",
+        "docx",
+        "pptx",
+        "xlsx",
+        "pdf"
+      ]
     },
     {
       "repo": "https://github.com/addyosmani/agent-skills.git",
