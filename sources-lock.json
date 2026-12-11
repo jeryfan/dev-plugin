@@ -2,280 +2,284 @@
   "skills": {
     "diagram-design": {
       "repo": "https://github.com/cathrynlavery/diagram-design.git",
-      "commit": "8a6398c"
+      "commit": "00d7c91"
     },
     "playwright-cli": {
       "repo": "https://github.com/microsoft/playwright-cli.git",
-      "commit": "bca79d3"
+      "commit": "9d4d8e9"
     },
     "skill-creator": {
       "repo": "https://github.com/anthropics/skills.git",
-      "commit": "6e83444"
+      "commit": "c82f95b"
     },
     "git-commit": {
       "repo": "https://github.com/github/awesome-copilot.git",
-      "commit": "248b8a4"
+      "commit": "661f6a7"
     },
     "grilling": {
       "repo": "https://github.com/mattpocock/skills.git",
-      "commit": "fe3b143"
+      "commit": "26fa27a"
     },
     "composition-patterns": {
       "repo": "https://github.com/vercel-labs/agent-skills.git",
-      "commit": "5a37a63"
+      "commit": "18e8440"
     },
     "web-design-guidelines": {
       "repo": "https://github.com/vercel-labs/agent-skills.git",
-      "commit": "5a37a63"
+      "commit": "18e8440"
     },
     "unslop-ui": {
       "repo": "https://github.com/heydamir/unslop.git",
-      "commit": "620163e",
+      "commit": "896748a",
       "upstream": "unslop"
     },
     "ponytail-audit": {
       "repo": "https://github.com/DietrichGebert/ponytail.git",
-      "commit": "ebd8654"
+      "commit": "14f133a"
     },
     "ponytail-review": {
       "repo": "https://github.com/DietrichGebert/ponytail.git",
-      "commit": "ebd8654"
+      "commit": "14f133a"
     },
     "architect": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "arena": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "automate-me": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "benchmark-checklist": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "blast-radius": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "bro": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "correct": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "create-formal-verification-skill": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "create-verification-skill": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "figure-it-out": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "how": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "in-your-own-words": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "interrogate": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "ketchup": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "ketchup-video": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "maintain-formal-verification-skill": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "maintain-verification-skill": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "make-bot-ui": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "no-comments": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
+    },
+    "no-prose": {
+      "repo": "https://github.com/cursor/plugins.git",
+      "commit": "8b41f68"
     },
     "poteto-help": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "poteto-mode": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "principle-attack-the-premise": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "principle-boundary-discipline": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "principle-build-the-lever": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "principle-encode-lessons-in-structure": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "principle-exhaust-the-design-space": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "principle-experience-first": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "principle-explain-the-number": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "principle-fix-root-causes": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "principle-foundational-thinking": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "principle-guard-the-context-window": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "principle-laziness-protocol": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "principle-make-operations-idempotent": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "principle-migrate-callers-then-delete-legacy-apis": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "principle-minimize-reader-load": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "principle-model-the-domain": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "principle-never-block-on-the-human": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "principle-outcome-oriented-execution": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "principle-prove-it-works": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "principle-redesign-from-first-principles": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "principle-separate-before-serializing-shared-state": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "principle-sequence-verifiable-units": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "principle-subtract-before-you-add": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "principle-test-behavior-not-implementation": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "principle-type-system-discipline": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "recall": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "reflect": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "reframe": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "setup-pstack": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "sharpen": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "show-me-your-work": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "statechart": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "swarm": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "tdd": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "teach": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "technical-writing": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "typescript-best-practices": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "unslop": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "why": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     }
   },
   "agents": {
@@ -285,21 +289,21 @@
     },
     "comment-sicko": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     },
     "poteto-agent": {
       "repo": "https://github.com/cursor/plugins.git",
-      "commit": "398a438"
+      "commit": "8b41f68"
     }
   },
   "commands": {
     "ponytail-audit": {
       "repo": "https://github.com/DietrichGebert/ponytail.git",
-      "commit": "ebd8654"
+      "commit": "14f133a"
     },
     "ponytail-review": {
       "repo": "https://github.com/DietrichGebert/ponytail.git",
-      "commit": "ebd8654"
+      "commit": "14f133a"
     }
   }
 }
