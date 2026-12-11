@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * pi 环境安装脚本（postinstall 触发）：把包内配置与说明同步到 ~/.pi/agent/。
- * 非破坏性：JSON 目标优先合并（只补缺失 key），AGENTS.md 覆盖前备份为 .bak。
+ * MCP 配置和 AGENTS.md 按包内文件覆盖，覆盖前备份为 .bak；settings.json 只补缺失的默认值。
  * 不代为安装外部 CLI / 二进制（如 playwright-cli 需用户自行安装）。
  */
 
@@ -85,13 +85,19 @@ function copyWithBackup(sourceName, sourcePath) {
   const targetPath = path.join(piAgentDir, sourceName);
   try {
     const source = fs.readFileSync(sourcePath);
+    if (sourceName === "mcp.json" && !isPlainObject(JSON.parse(source.toString("utf8"))?.mcpServers)) {
+      throw new Error(".mcp.json 必须包含 mcpServers 对象");
+    }
     if (fs.existsSync(targetPath)) {
-      if (fs.readFileSync(targetPath).equals(source)) {
+      const previous = fs.readFileSync(targetPath);
+      if (previous.equals(source)) {
         console.log(`[setup-pi] ${sourceName} 无需更新`);
         return;
       }
       const backupPath = `${targetPath}.bak`;
-      fs.copyFileSync(targetPath, backupPath);
+      // 旧配置可能含凭据；已有备份也只允许当前用户读写。
+      if (fs.existsSync(backupPath)) fs.chmodSync(backupPath, 0o600);
+      fs.writeFileSync(backupPath, previous, { mode: 0o600 });
       console.log(`[setup-pi] 已有 ${sourceName} 与包内版本不同，已备份到 ${backupPath}`);
     }
     fs.mkdirSync(piAgentDir, { recursive: true });
@@ -103,11 +109,10 @@ function copyWithBackup(sourceName, sourcePath) {
 }
 
 function main() {
-  // 1. MCP 配置（合并，保留用户已有的 mcpServers）
-  mergeJsonToPiAgent("mcp.json", path.join(repoRoot, ".mcp.json"));
-  // 2. 全局 AGENTS.md（覆盖前备份）
+  // MCP 配置和全局说明以仓库为准，覆盖前备份。
+  copyWithBackup("mcp.json", path.join(repoRoot, ".mcp.json"));
   copyWithBackup("AGENTS.md", path.join(repoRoot, ".pi", "AGENTS.md"));
-  // 3. settings 默认值（合并）
+  // 只补 settings 默认值，保留本机的包列表等设置。
   mergeJsonToPiAgent("settings.json", path.join(repoRoot, ".pi", "settings.json"));
 }
 

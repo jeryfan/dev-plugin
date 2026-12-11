@@ -31,7 +31,7 @@ dev-plugin/
 └── scripts/
     ├── sync-mcp.js                   # 同步 mcp.json 与 Kimi MCP 配置
     ├── sync-sources.js               # 同步第三方资源（--check 只查上游版本不落盘）
-    ├── setup-pi.js                   # 配置 pi 的全局 MCP 与 AGENTS.md（合并式，非覆盖）
+    ├── setup-pi.js                   # 同步 pi 全局 MCP 与 AGENTS.md，补充 settings 默认值
     ├── check.js                      # 离线体检：版本/frontmatter/lock/MCP 一致性
     └── bump-version.js               # 统一更新清单版本号
 ```
@@ -116,7 +116,11 @@ pi update --extensions
 pi install /absolute/path/to/dev-plugin
 ```
 
-> 注意：pi 安装会触发本包的 `postinstall`。`scripts/setup-pi.js` 同步配置到 `~/.pi/agent/`：`mcp.json` 与 `settings.json` 走目标优先深合并（只补你缺失的 key，已有配置保留）；`AGENTS.md` 覆盖前先把已有版本备份为 `AGENTS.md.bak`。
+本包的 `postinstall` 通过 `scripts/setup-pi.js` 同步 `~/.pi/agent/` 下的配置：
+
+- `mcp.json`：以仓库 `.mcp.json` 为准，整份替换。本机独有的服务会被移除，同名服务的参数也会被还原。文件内容不同时先将旧文件备份为 `mcp.json.bak`；内容相同则不写。
+- `AGENTS.md`：以 `.pi/AGENTS.md` 为准，覆盖前将旧文件备份为 `AGENTS.md.bak`。
+- `settings.json`：只补充缺失的默认值，保留本机已有设置和已安装的包列表。
 
 ## 维护
 
@@ -182,11 +186,9 @@ pi install /absolute/path/to/dev-plugin
 
 只改 `.mcp.json`，然后运行 `node scripts/sync-mcp.js`（脚本会同步生成 `mcp.json` 并内联到 `kimi.plugin.json`）。Claude / Codex 直接读 `.mcp.json`，无需手动同步。发版前仍需按上文执行完整的 `npm run sync`。
 
-> 需要凭据的 server，启动 agent 前导出对应环境变量，token 不要写进仓库：
-> - `gitea`：需 [gitea-mcp](https://gitea.com/gitea/gitea-mcp/releases) 二进制在 `PATH` 中，导出 `GITEA_HOST`（如 `https://gitea.com`）与 `GITEA_TOKEN`
-> - `github`：GitHub 官方远程 MCP（`https://api.githubcopilot.com/mcp/`），无需安装，导出 `GITHUB_TOKEN`（GitHub PAT）
+> `github` 使用 [GitHub 官方远程 MCP 服务](https://api.githubcopilot.com/mcp/)，无需安装本地服务。使用时，在启动客户端前导出 `GITHUB_TOKEN`（GitHub 个人访问令牌），不要将令牌写入仓库。
 
-> 注：Agent Plugins 1.0 规范要求根目录为 `mcp.json`；Kimi 的 `mcpServers` 内联在 `kimi.plugin.json`，这就是同步脚本存在的原因。本包的 `postinstall` 会通过 `scripts/setup-pi.js` 把 MCP 合并进 pi 的全局配置（保留你已有的 mcpServers)，行为见安装说明。
+> Agent Plugins 1.0 要求根目录提供 `mcp.json`，Kimi 则要求将 `mcpServers` 内联到 `kimi.plugin.json`。pi 全局 MCP 配置的覆盖与备份规则见 [pi 安装说明](#pi)。
 
 ### 版本号
 
