@@ -1,11 +1,6 @@
 {
   "skills": [
     {
-      "repo": "https://github.com/anthropics/claude-plugins-official.git",
-      "path": "plugins/frontend-design/skills",
-      "include": ["frontend-design"]
-    },
-    {
       "repo": "https://github.com/cathrynlavery/diagram-design.git"
     },
     {
@@ -13,30 +8,9 @@
       "include": ["playwright-cli"]
     },
     {
-      "repo": "https://github.com/citrolabs/ego-lite.git",
-      "path": "skills",
-      "include": ["ego-browser"]
-    },
-    {
       "repo": "https://github.com/anthropics/skills.git",
       "path": "skills",
-      "include": [
-        "skill-creator",
-        "mcp-builder",
-        "webapp-testing",
-        "docx",
-        "pptx",
-        "xlsx",
-        "pdf"
-      ]
-    },
-    {
-      "repo": "https://github.com/addyosmani/agent-skills.git",
-      "path": "skills",
-      "include": [
-        "code-review-and-quality",
-        "debugging-and-error-recovery"
-      ]
+      "include": ["skill-creator"]
     },
     {
       "repo": "https://github.com/github/awesome-copilot.git",
@@ -53,7 +27,6 @@
       "path": "skills",
       "include": [
         "web-design-guidelines",
-        "react-view-transitions",
         "composition-patterns"
       ]
     },

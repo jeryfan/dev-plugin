@@ -1,9 +1,5 @@
 {
   "skills": {
-    "frontend-design": {
-      "repo": "https://github.com/anthropics/claude-plugins-official.git",
-      "commit": "9555ab2"
-    },
     "diagram-design": {
       "repo": "https://github.com/cathrynlavery/diagram-design.git",
       "commit": "8a6398c"
@@ -12,45 +8,9 @@
       "repo": "https://github.com/microsoft/playwright-cli.git",
       "commit": "bca79d3"
     },
-    "ego-browser": {
-      "repo": "https://github.com/citrolabs/ego-lite.git",
-      "commit": "56589ea"
-    },
-    "docx": {
-      "repo": "https://github.com/anthropics/skills.git",
-      "commit": "6e83444"
-    },
-    "mcp-builder": {
-      "repo": "https://github.com/anthropics/skills.git",
-      "commit": "6e83444"
-    },
-    "pdf": {
-      "repo": "https://github.com/anthropics/skills.git",
-      "commit": "6e83444"
-    },
-    "pptx": {
-      "repo": "https://github.com/anthropics/skills.git",
-      "commit": "6e83444"
-    },
     "skill-creator": {
       "repo": "https://github.com/anthropics/skills.git",
       "commit": "6e83444"
-    },
-    "webapp-testing": {
-      "repo": "https://github.com/anthropics/skills.git",
-      "commit": "6e83444"
-    },
-    "xlsx": {
-      "repo": "https://github.com/anthropics/skills.git",
-      "commit": "6e83444"
-    },
-    "code-review-and-quality": {
-      "repo": "https://github.com/addyosmani/agent-skills.git",
-      "commit": "e997ac5"
-    },
-    "debugging-and-error-recovery": {
-      "repo": "https://github.com/addyosmani/agent-skills.git",
-      "commit": "e997ac5"
     },
     "git-commit": {
       "repo": "https://github.com/github/awesome-copilot.git",
@@ -61,10 +21,6 @@
       "commit": "fe3b143"
     },
     "composition-patterns": {
-      "repo": "https://github.com/vercel-labs/agent-skills.git",
-      "commit": "5a37a63"
-    },
-    "react-view-transitions": {
       "repo": "https://github.com/vercel-labs/agent-skills.git",
       "commit": "5a37a63"
     },
