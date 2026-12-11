@@ -7,13 +7,6 @@
     "context7": {
       "command": "npx",
       "args": ["-y", "@upstash/context7-mcp@4.7.0"]
-    },
-    "github": {
-      "type": "http",
-      "url": "https://api.githubcopilot.com/mcp/",
-      "headers": {
-        "Authorization": "Bearer ${GITHUB_TOKEN}"
-      }
     }
   }
 }

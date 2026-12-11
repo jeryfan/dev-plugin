@@ -186,8 +186,6 @@ pi install /absolute/path/to/dev-plugin
 
 只改 `.mcp.json`，然后运行 `node scripts/sync-mcp.js`（脚本会同步生成 `mcp.json` 并内联到 `kimi.plugin.json`）。Claude / Codex 直接读 `.mcp.json`，无需手动同步。发版前仍需按上文执行完整的 `npm run sync`。
 
-> `github` 使用 [GitHub 官方远程 MCP 服务](https://api.githubcopilot.com/mcp/)，无需安装本地服务。使用时，在启动客户端前导出 `GITHUB_TOKEN`（GitHub 个人访问令牌），不要将令牌写入仓库。
-
 > Agent Plugins 1.0 要求根目录提供 `mcp.json`，Kimi 则要求将 `mcpServers` 内联到 `kimi.plugin.json`。pi 全局 MCP 配置的覆盖与备份规则见 [pi 安装说明](#pi)。
 
 ### 版本号

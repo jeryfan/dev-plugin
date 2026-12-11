@@ -17,13 +17,6 @@
         "-y",
         "@upstash/context7-mcp@4.7.0"
       ]
-    },
-    "github": {
-      "type": "streamable-http",
-      "url": "https://api.githubcopilot.com/mcp/",
-      "headers": {
-        "Authorization": "Bearer ${GITHUB_TOKEN}"
-      }
     }
   }
 }
